@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《房總醫家人名錄》（河崎英齋，千葉大學附屬圖書館亥鼻分館，國書 300055641） / Bōsō ika jinmeiroku — A Directory of Medical Practitioners in the Bōsō Region of Japan (1825)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25431144</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「房総医家人名録」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055641">2012080851</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨。逐欄本以〔 〕標小字，以｜分隔雙行。閱讀本依界欄分行，以圓括號標出小字，保留疑讀及原見句讀。 ab represents a contents entry or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>房總醫家人名錄</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/2"/>
+<ab xml:id="c003L01" type="label" n="L01">序</ab>
+<ab xml:id="c003L02" type="column" n="L02">英齋君講說<unclear>彝</unclear>倫之道於兩總</ab>
+<ab xml:id="c003L03" type="column" n="L03">之間有年于此然君多主扁桑</ab>
+<ab xml:id="c003L04" type="column" n="L04">氏一日錄醫家姓名數十百家</ab>
+<ab xml:id="c003L05" type="column" n="L05">以爲小冊子好事者見之曰請</ab>
+<ab xml:id="c003L06" type="column" n="L06">上之梓先白土氏不減所編醫</ab>
+<ab xml:id="c003L07" type="column" n="L07">家人名錄也君<unclear>辭</unclear>鄙俚以取世</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">之嘲請之者曰君諭于人以彝</ab>
+<ab xml:id="c004R02" type="column" n="R02">倫道彝倫以事于父母爲本人</ab>
+<ab xml:id="c004R03" type="column" n="R03">不無以疾病子弟侍疾必嘗藥</ab>
+<ab xml:id="c004R04" type="column" n="R04">豈人々而得嘗之乎必擇醫而</ab>
+<ab xml:id="c004R05" type="column" n="R05">從之若夫擇醫不精庸醫誤而</ab>
+<ab xml:id="c004R06" type="column" n="R06">父兄夭札則子弟何以逭其罪</ab>
+<ab xml:id="c004R07" type="column" n="R07">乎矣當今太平皇澤周于四表</ab>
+<ab xml:id="c004L01" type="column" n="L01">然我總及房州閭里偏僻隔鄕</ab>
+<ab xml:id="c004L02" type="column" n="L02">不通姓名醫家之工拙誰其知</ab>
+<ab xml:id="c004L03" type="column" n="L03">之乎君以所輯公于世則閭里</ab>
+<ab xml:id="c004L04" type="column" n="L04">子弟坐知其巧拙擇國手而託</ab>
+<ab xml:id="c004L05" type="column" n="L05">父兄疾病則庶無夭札乎且顯</ab>
+<ab xml:id="c004L06" type="column" n="L06">房總文物之盛也於世嘲何爲</ab>
+<ab xml:id="c004L07" type="column" n="L07">哉君於是諾更恐其遺漏偏搜</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">索內外殊料無所漏書旣成使</ab>
+<ab xml:id="c005R02" type="column" n="R02">余序余不敏何以當之乎君敢</ab>
+<ab xml:id="c005R03" type="column" n="R03">不許則以其言爲序云爾</ab>
+<ab xml:id="c005R04" type="column" n="R04">文政八乙酉仲冬</ab>
+<ab xml:id="c005R05" type="column" n="R05">南總晩生積小軒主人謹誌</ab>
+<ab xml:id="c005L01" type="label" n="L01">房總醫家人名錄</ab>
+<ab xml:id="c005L02" type="column" n="L02">英齋　河埼吉輯錄</ab>
+<ab xml:id="c005L03" type="column" n="L03">南總　大原貫魚校</ab>
+<ab xml:id="c005L04" type="column" n="L04">市原縣</ab>
+<ab xml:id="c005L05" type="column" n="L05">本科　菊間　菊地玄榮</ab>
+<ab xml:id="c005L06" type="column" n="L06">仝　大馬屋　岡山良益</ab>
+<ab xml:id="c005L07" type="column" n="L07">仝　永吉　神谷隆司</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">本科　皿木　星野龍德</ab>
+<ab xml:id="c006R02" type="column" n="R02">仝　八幡　岡野養庵</ab>
+<ab xml:id="c006R03" type="column" n="R03">內外家　山木　伊藤榮仙</ab>
+<ab xml:id="c006R04" type="column" n="R04">本科　能滿　志賀松慶</ab>
+<ab xml:id="c006R05" type="column" n="R05">仝　松崎　東條桃仙</ab>
+<ab xml:id="c006R06" type="column" n="R06">仝　新堀　高橋龍慶</ab>
+<ab xml:id="c006R07" type="column" n="R07">仝　同所　中田良仲</ab>
+<ab xml:id="c006L01" type="column" n="L01">仝　土宇　吉野文良</ab>
+<ab xml:id="c006L02" type="column" n="L02">仝　山倉　三橋榮庵</ab>
+<ab xml:id="c006L03" type="column" n="L03">仝　今津　石井靜瑞</ab>
+<ab xml:id="c006L04" type="column" n="L04">仝　五井　望月文敬</ab>
+<ab xml:id="c006L05" type="column" n="L05">仝　五所　吉田玄貞</ab>
+<ab xml:id="c006L06" type="column" n="L06">孕科<hi rend="small">有癩風水腫鼓脹｜小便閉瘡毒奇法</hi>　神代　立野暢充</ab>
+<ab xml:id="c006L07" type="column" n="L07">仝　男　龍德</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">本科　青柳　地引元泰</ab>
+<ab xml:id="c007R02" type="column" n="R02">仝　姉ヶ崎　倉田元敬</ab>
+<ab xml:id="c007R03" type="column" n="R03">仝<hi rend="small">有帶下淋｜瀝之妙法</hi>　松ヶ島　吉野七郎左衛門</ab>
+<ab xml:id="c007R04" type="column" n="R04">仝　柏原　森重左衛門</ab>
+<ab xml:id="c007R05" type="column" n="R05">仝　內田　河內良甫</ab>
+<ab xml:id="c007R06" type="column" n="R06">仝　牛久　藏人元甫</ab>
+<ab xml:id="c007R07" type="column" n="R07">眼家　七日市場　齊藤文平</ab>
+<ab xml:id="c007L01" type="column" n="L01">本科　有木　田原玄仙</ab>
+<ab xml:id="c007L02" type="column" n="L02">仝　西ノ村　櫻井慶叔</ab>
+<ab xml:id="c007L03" type="column" n="L03">仝　新生　字引文英</ab>
+<ab xml:id="c007L04" type="column" n="L04">眼家<hi rend="small">有瘡毒癩｜疾之奇法</hi>　前原　早川文仲</ab>
+<ab xml:id="c007L05" type="column" n="L05">本科　五井　北嶋栁見</ab>
+<ab xml:id="c007L06" type="column" n="L06">仝　入沼　松原玄益</ab>
+<ab xml:id="c007L07" type="column" n="L07">眼家　本鄕　脇屋市朗</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">眼家<hi rend="small">受業于土生｜玄碩先生</hi>　內田　伊藤玄林</ab>
+<ab xml:id="c008R02" type="column" n="R02">內外科　山木　伊藤宋仙</ab>
+<ab xml:id="c008R03" type="column" n="R03">長柄縣</ab>
+<ab xml:id="c008R04" type="column" n="R04">內科　高師　四方田加能</ab>
+<ab xml:id="c008R05" type="column" n="R05">仝　同所　渡邊又玄</ab>
+<ab xml:id="c008L01" type="column" n="L01">內外　茂原　鈴木左膳</ab>
+<ab xml:id="c008L02" type="column" n="L02">小兒科　同所　中嶋元貞</ab>
+<ab xml:id="c008L03" type="column" n="L03">內外　同所　木嶋祐元</ab>
+<ab xml:id="c008L04" type="column" n="L04">本科　八斗　大矢宋貞</ab>
+<ab xml:id="c008L05" type="column" n="L05">瘍醫　宮原　古屋文德</ab>
+<ab xml:id="c008L06" type="column" n="L06">內外家　眞名　橫田玄的</ab>
+<ab xml:id="c008L07" type="column" n="L07">仝　男　數馬</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">本科　眞名　內田玄洞</ab>
+<ab xml:id="c009R02" type="column" n="R02">仝　岩手　安藤東叔</ab>
+<ab xml:id="c009R03" type="column" n="R03">內療　古所　野田元恒</ab>
+<ab xml:id="c009R04" type="column" n="R04">仝　福島　高橋玄泰</ab>
+<ab xml:id="c009R05" type="column" n="R05">仝　南橫川　倉持宗郁</ab>
+<ab xml:id="c009R06" type="column" n="R06">古方　牛込　鈴木玄瑞</ab>
+<ab xml:id="c009R07" type="column" n="R07">內科　古母左　池上了益</ab>
+<ab xml:id="c009L01" type="column" n="L01">本科　同所　池上了伯</ab>
+<ab xml:id="c009L02" type="column" n="L02">仝　一ツ松　片岡文郁</ab>
+<ab xml:id="c009L03" type="column" n="L03">外治<hi rend="small">家法神農｜膏名于世</hi>　同所　井上元信</ab>
+<ab xml:id="c009L04" type="column" n="L04">本科　同所　酒井玄通</ab>
+<ab xml:id="c009L05" type="column" n="L05">仝　中里　江澤玄格</ab>
+<ab xml:id="c009L06" type="column" n="L06">古方<hi rend="small">有素問小傳有｜常医話圖南路史之著述</hi>　青野　秋葉良<unclear>珉</unclear></ab>
+<ab xml:id="c009L07" type="column" n="L07">內科　雞谷　石川東順</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">內外科　萱場　中鄕立琢</ab>
+<ab xml:id="c010R02" type="column" n="R02">內科　法目　大野養坦</ab>
+<ab xml:id="c010R03" type="column" n="R03">眼家　岩井　市原保三</ab>
+<ab xml:id="c010R04" type="column" n="R04">內外科　青野　秋葉元益</ab>
+<ab xml:id="c010R05" type="column" n="R05">本科　小滝　小山元考</ab>
+<ab xml:id="c010R06" type="column" n="R06">仝　岩井　市原文伯</ab>
+<ab xml:id="c010R07" type="column" n="R07">眼家　長谷　外山左門</ab>
+<ab xml:id="c010L01" type="column" n="L01">內外科　上市場　久我玄眞</ab>
+<ab xml:id="c010L02" type="column" n="L02">仝　同　玄章</ab>
+<ab xml:id="c010L03" type="column" n="L03">內科　同所　田中玄龍</ab>
+<ab xml:id="c010L04" type="column" n="L04">仝　上ノ鄕　中鄕玄格</ab>
+<ab xml:id="c010L05" type="column" n="L05">蘭方家　北山田　粒良見龍</ab>
+<ab xml:id="c010L06" type="column" n="L06">內科　大谷木　御薗生宗純</ab>
+<ab xml:id="c010L07" type="column" n="L07">仝　一ノ宮　高原玄叔</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">內科　椎木　多紀樾軒</ab>
+<ab xml:id="c011R02" type="column" n="R02">外科　同所　弓削道筑</ab>
+<ab xml:id="c011R03" type="column" n="R03">內科　中原　吉田溫貞</ab>
+<ab xml:id="c011R04" type="column" n="R04">仝　同所　吉田瑞龍</ab>
+<ab xml:id="c011R05" type="column" n="R05">仝　綱田　關祐民</ab>
+<ab xml:id="c011R06" type="column" n="R06">外科　東浪見　鵜澤新之丞</ab>
+<ab xml:id="c011R07" type="column" n="R07">仝　同所　秋葉市之進</ab>
+<ab xml:id="c011L01" type="column" n="L01">內科　和泉　吉田要人</ab>
+<ab xml:id="c011L02" type="column" n="L02">仝　金田　原田元貞</ab>
+<ab xml:id="c011L03" type="column" n="L03">仝　水口　長見文英</ab>
+<ab xml:id="c011L04" type="column" n="L04">鍼治　一ツ村　中村溪歌</ab>
+<ab xml:id="c011L05" type="column" n="L05"><hi rend="small">內科｜鍼治</hi>　同所　片岡文貞</ab>
+<ab xml:id="c011L06" type="column" n="L06">本科　永田　鳥居隆庵</ab>
+<ab xml:id="c011L07" type="column" n="L07">眼家<hi rend="small">徂徠先生｜育跡</hi>　同所　荻生順祥</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">本科　永田　鵜澤享元</ab>
+<ab xml:id="c012R02" type="column" n="R02">仝　同所　牛丸宣禎</ab>
+<ab xml:id="c012R03" type="column" n="R03">山邊縣</ab>
+<ab xml:id="c012R04" type="column" n="R04">內科　東金　田波孝安</ab>
+<ab xml:id="c012R05" type="column" n="R05">仝<hi rend="small">善書宗<hi rend="small">二</hi>｜羲<hi rend="small">一</hi>之</hi>　同所　野瀨養三</ab>
+<ab xml:id="c012L01" type="column" n="L01">仝　田間　中村松敬</ab>
+<ab xml:id="c012L02" type="column" n="L02">眼家　大網　三木孫四郎</ab>
+<ab xml:id="c012L03" type="column" n="L03">本科　清水　杉浦玄庵</ab>
+<ab xml:id="c012L04" type="column" n="L04">內外科　今泉　大塚寬喜</ab>
+<ab xml:id="c012L05" type="column" n="L05">內科　同所　佐久間宗順</ab>
+<ab xml:id="c012L06" type="column" n="L06">仝　田中　松尾尚民</ab>
+<ab xml:id="c012L07" type="column" n="L07">仝　細草　原祐智</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">啞科　經田　今井雲周</ab>
+<ab xml:id="c013R02" type="column" n="R02">內科　大網　齊藤又玄</ab>
+<ab xml:id="c013R03" type="column" n="R03">仝　同所　串田元俊</ab>
+<ab xml:id="c013R04" type="column" n="R04">古方　西名幸谷　鵜澤元泰</ab>
+<ab xml:id="c013R05" type="column" n="R05">本科　北ノ幸谷　田波貞純</ab>
+<ab xml:id="c013R06" type="column" n="R06">內科<hi rend="small">善俳諧号<hi rend="small">レ</hi>青｜葉庵述偶遊紀行</hi>　東金　北鄕了意</ab>
+<ab xml:id="c013R07" type="column" n="R07">產術家　四天木　巖田宗益</ab>
+<ab xml:id="c013L01" type="column" n="L01">內科　中村　鵜澤良保</ab>
+<ab xml:id="c013L02" type="column" n="L02">仝　油井　篠埼養律</ab>
+<ab xml:id="c013L03" type="column" n="L03">蘭學醫　福俵　島公齋</ab>
+<ab xml:id="c013L04" type="column" n="L04">內科　北幸谷　高知尾養<unclear>珉</unclear></ab>
+<ab xml:id="c013L05" type="column" n="L05">外科　木原　杉谷元伯</ab>
+<ab xml:id="c013L06" type="column" n="L06">本科　永國　吉野元周</ab>
+<ab xml:id="c013L07" type="column" n="L07">古方家　山口　雜閑玄雄</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">本科　眞龜　中村庸齋</ab>
+<ab xml:id="c014R02" type="column" n="R02">外家　同所　高柳壽生</ab>
+<ab xml:id="c014R03" type="column" n="R03">古方　中村　鵜澤泰輔</ab>
+<ab xml:id="c014R04" type="column" n="R04">眼療　求名　島津元貞</ab>
+<ab xml:id="c014R05" type="column" n="R05">外家　武射田　櫻田宗伯</ab>
+<ab xml:id="c014R06" type="column" n="R06">仝　片貝　花澤元貞</ab>
+<ab xml:id="c014R07" type="column" n="R07">內治　同所　服部長玄</ab>
+<ab xml:id="c014L01" type="column" n="L01">內科　本須賀　鷲見道賢</ab>
+<ab xml:id="c014L02" type="column" n="L02">仝　男　元碩</ab>
+<ab xml:id="c014L03" type="column" n="L03">鍼治　大榎　芹川孝順</ab>
+<ab xml:id="c014L04" type="column" n="L04">幼科　家德　土井龍雲</ab>
+<ab xml:id="c014L05" type="column" n="L05">本科　前之內　伊佐良節</ab>
+<ab xml:id="c014L06" type="column" n="L06">中風家<hi rend="small">其術稱松葉｜藥雷名于世</hi>　片貝　渡邊杏庵</ab>
+<ab xml:id="c014L07" type="column" n="L07">內科　富田　土屋良順</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">本科　柏崎　府川章澤</ab>
+<ab xml:id="c015R02" type="column" n="R02">外術　砂子　上田文長</ab>
+<ab xml:id="c015R03" type="column" n="R03">孕科　上谷　今關玄<unclear>僊</unclear></ab>
+<ab xml:id="c015R04" type="column" n="R04">眼家　同所　同　玄庵</ab>
+<ab xml:id="c015R05" type="column" n="R05">本科　飯塚　富塚惺齋</ab>
+<ab xml:id="c015R06" type="column" n="R06">內外家　土氣　渡邊玄<unclear>僊</unclear></ab>
+<ab xml:id="c015R07" type="column" n="R07">本科　池田　大田貞三</ab>
+<ab xml:id="c015L01" type="column" n="L01">武射縣</ab>
+<ab xml:id="c015L02" type="column" n="L02">本科　蓮沼　朝日政齋</ab>
+<ab xml:id="c015L03" type="column" n="L03">外家　同所　遠藤鼎</ab>
+<ab xml:id="c015L04" type="column" n="L04">內科　屋形　海保俊良</ab>
+<ab xml:id="c015L05" type="column" n="L05">仝　同所　男　良澤</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">內科　廣瀨　廣瀨養齋</ab>
+<ab xml:id="c016R02" type="column" n="R02">仝　小關　小川章禎</ab>
+<ab xml:id="c016R03" type="column" n="R03">眼家　川代　杉本周保</ab>
+<ab xml:id="c016R04" type="column" n="R04">本科　關內　齊藤玄悅</ab>
+<ab xml:id="c016R05" type="column" n="R05">孕術　津部　古寺立齋</ab>
+<ab xml:id="c016R06" type="column" n="R06">理<unclear>癥</unclear>家　和田　圓城寺良溫</ab>
+<ab xml:id="c016R07" type="column" n="R07">內外　雨坪　布留川元亮</ab>
+<ab xml:id="c016L01" type="column" n="L01">內科　木原　柳元里</ab>
+<ab xml:id="c016L02" type="column" n="L02">仝　津部　吉岡久清</ab>
+<ab xml:id="c016L03" type="column" n="L03">仝　富田　東泰淳</ab>
+<ab xml:id="c016L04" type="column" n="L04">外家　上橫　楠多門</ab>
+<ab xml:id="c016L05" type="column" n="L05">內科　同所　同　正<unclear>僊</unclear></ab>
+<ab xml:id="c016L06" type="column" n="L06">仝　草深　牧野文睿</ab>
+<ab xml:id="c016L07" type="column" n="L07">眼家　富田幸谷　平山周平</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">眼科　寺崎　森長達</ab>
+<ab xml:id="c017R02" type="column" n="R02">內科<hi rend="small">妙于卜術</hi>　田越　和田保安</ab>
+<ab xml:id="c017R03" type="column" n="R03">接骨術　生子　鈴木玄宅</ab>
+<ab xml:id="c017R04" type="column" n="R04">孕婦家　清水　伊藤文郁</ab>
+<ab xml:id="c017R05" type="column" n="R05">外科　蕪木　太田玄碩</ab>
+<ab xml:id="c017R06" type="column" n="R06">本科　山中　但馬多沖</ab>
+<ab xml:id="c017R07" type="column" n="R07">仝<hi rend="small">易學家</hi>　山室　矢田要人</ab>
+<ab xml:id="c017L01" type="column" n="L01">仝　家子　增田三以</ab>
+<ab xml:id="c017L02" type="column" n="L02">梅毒科　極樂寺　山本治太夫</ab>
+<ab xml:id="c017L03" type="column" n="L03">產術　成東　伊庭靜一</ab>
+<ab xml:id="c017L04" type="column" n="L04">調<unclear>癥</unclear>家　借毛　秋葉五太夫</ab>
+<ab xml:id="c017L05" type="column" n="L05">本科　登リ　松岡東榮</ab>
+<ab xml:id="c017L06" type="column" n="L06">仝　西村　平渡玄仲</ab>
+<ab xml:id="c017L07" type="column" n="L07">外家　松鄕　高岡東竹</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">內治　<unclear>卅</unclear>深　堀本文績</ab>
+<ab xml:id="c018R02" type="column" n="R02">內科　廣根　椎尾玄周</ab>
+<ab xml:id="c018R03" type="column" n="R03">外治　木戶　八角鵬平</ab>
+<ab xml:id="c018R04" type="column" n="R04">眼家　八幡　諏訪秀益</ab>
+<ab xml:id="c018R05" type="column" n="R05">內治　折戶　鈴木<unclear>僊</unclear><unclear>齊</unclear></ab>
+<ab xml:id="c018R06" type="column" n="R06">古醫方　姬島　鈴木養齋</ab>
+<ab xml:id="c018R07" type="column" n="R07">內治　仝所　浦上甚五兵衛</ab>
+<ab xml:id="c018L01" type="column" n="L01"><hi rend="small">孕家｜鍼治</hi>　成東　宮野千之</ab>
+<ab xml:id="c018L02" type="column" n="L02">治癩風家　同所　安井半十郎</ab>
+<ab xml:id="c018L03" type="column" n="L03">埴生縣</ab>
+<ab xml:id="c018L04" type="column" n="L04">內科　山內　古市春榮</ab>
+<ab xml:id="c018L05" type="column" n="L05">本科　佐壺　池田通正</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">本科　男　通泉</ab>
+<ab xml:id="c019R02" type="column" n="R02">仝　報恩寺　山本玄杏</ab>
+<ab xml:id="c019R03" type="column" n="R03">仝　一野々　江澤多仲</ab>
+<ab xml:id="c019R04" type="column" n="R04">仝　長南　栗山周齋</ab>
+<ab xml:id="c019R05" type="column" n="R05">仝　同所　武田玄養</ab>
+<ab xml:id="c019R06" type="column" n="R06">仝　同所　大田玄英</ab>
+<ab xml:id="c019R07" type="column" n="R07">外家　水沼　菅田龍貞</ab>
+<ab xml:id="c019L01" type="column" n="L01">內科　芝原　江澤良仙</ab>
+<ab xml:id="c019L02" type="column" n="L02">眼療　永吉　千葉彌司馬</ab>
+<ab xml:id="c019L03" type="column" n="L03">仝　同　欽齋</ab>
+<ab xml:id="c019L04" type="column" n="L04">內科　坂本　根本元津</ab>
+<ab xml:id="c019L05" type="column" n="L05">仝　米滿　糸井玄泉</ab>
+<ab xml:id="c019L06" type="column" n="L06">仝　男　玄通</ab>
+<ab xml:id="c019L07" type="column" n="L07">仝　永吉　森文洋</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">眼家<hi rend="small">尾州馬嶋｜家傳</hi>　八幡原　高石孫右衛門</ab>
+<ab xml:id="c020R02" type="column" n="R02">夷隅縣</ab>
+<ab xml:id="c020R03" type="column" n="R03">眼家　菅谷　加藤道哲</ab>
+<ab xml:id="c020R04" type="column" n="R04">內科　同所　加藤良順</ab>
+<ab xml:id="c020R05" type="column" n="R05">古方家　小又井　小高多沖</ab>
+<ab xml:id="c020L01" type="column" n="L01">內科　今關　田丸健長</ab>
+<ab xml:id="c020L02" type="column" n="L02">仝　大上　齊藤玄龍</ab>
+<ab xml:id="c020L03" type="column" n="L03">仝　宿戶　酒井良輔</ab>
+<ab xml:id="c020L04" type="column" n="L04">仝　同所　磯野新吾</ab>
+<ab xml:id="c020L05" type="column" n="L05">仝　刈谷　鈴木梅軒</ab>
+<ab xml:id="c020L06" type="column" n="L06">仝　作田　加茂心菴</ab>
+<ab xml:id="c020L07" type="column" n="L07">內外家　六軒町　村山孝伯</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">本科　御宿戶　松濟<unclear>珉</unclear></ab>
+<ab xml:id="c021R02" type="column" n="R02">仝　岩和田　山口龍庵</ab>
+<ab xml:id="c021R03" type="column" n="R03">仝　新宮　石津松益</ab>
+<ab xml:id="c021R04" type="column" n="R04">仝　沢倉　石川周菴</ab>
+<ab xml:id="c021R05" type="column" n="R05">仝　勝浦　石津伯元</ab>
+<ab xml:id="c021R06" type="column" n="R06">仝　植野　吉野榮碩</ab>
+<ab xml:id="c021R07" type="column" n="R07">仝<hi rend="small">所著有<hi rend="small">二</hi>嘗｜艸堂知驗<hi rend="small">一</hi></hi>　森宮　宇野將監</ab>
+<ab xml:id="c021L01" type="column" n="L01">眼家　男　君道</ab>
+<ab xml:id="c021L02" type="column" n="L02">本科　札森　高師山城</ab>
+<ab xml:id="c021L03" type="column" n="L03">仝　下大多喜　野村敬甫</ab>
+<ab xml:id="c021L04" type="column" n="L04">仝<hi rend="small">大多喜<unclear>侯</unclear>｜之医</hi>　大多喜　菊地道意</ab>
+<ab xml:id="c021L05" type="column" n="L05">仝　同所　青木英峻</ab>
+<ab xml:id="c021L06" type="column" n="L06">仝　同所　渡邊雄徹</ab>
+<ab xml:id="c021L07" type="column" n="L07">仝　松野　鈴木沖適</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">本科　万騎　尾形玄友</ab>
+<ab xml:id="c022R02" type="column" n="R02">仝　山田　前山隨碩</ab>
+<ab xml:id="c022R03" type="column" n="R03">仝　大野　藤平周輔</ab>
+<ab xml:id="c022R04" type="column" n="R04">仝　行川　福山道玄</ab>
+<ab xml:id="c022R05" type="column" n="R05">仝　小沢　相壁通朴</ab>
+<ab xml:id="c022R06" type="column" n="R06">仝　同所　同　壽伯</ab>
+<ab xml:id="c022R07" type="column" n="R07">仝　大原　藤井專菴</ab>
+<ab xml:id="c022L01" type="column" n="L01">本科　長者町　縣玄道</ab>
+<ab xml:id="c022L02" type="column" n="L02">仝　同所　金綱元峻</ab>
+<ab xml:id="c022L03" type="column" n="L03">蘭家　若山　山本貞齋</ab>
+<ab xml:id="c022L04" type="column" n="L04">本科　深堀　味岡仙菴</ab>
+<ab xml:id="c022L05" type="column" n="L05">仝　同所　吉田祐菴</ab>
+<ab xml:id="c022L06" type="column" n="L06">啞科　新田　鶴岡孝菴</ab>
+<ab xml:id="c022L07" type="column" n="L07">內科　同所　同　三貞</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">眼家<hi rend="small">兼產術</hi>　新田　江澤周菴</ab>
+<ab xml:id="c023R02" type="column" n="R02">望<unclear>駝</unclear>縣</ab>
+<ab xml:id="c023R03" type="column" n="R03">內科　木更津　遠山章甫</ab>
+<ab xml:id="c023R04" type="column" n="R04">仝　同所　森春安</ab>
+<ab xml:id="c023R05" type="column" n="R05">眼家　同所　土岐純庵</ab>
+<ab xml:id="c023R06" type="column" n="R06">本科　同所　奧村玄怡</ab>
+<ab xml:id="c023R07" type="column" n="R07"><hi rend="small">學医｜仝</hi>　同所　大澤意仲</ab>
+<ab xml:id="c023L01" type="column" n="L01">本科　矢那　本多養元</ab>
+<ab xml:id="c023L02" type="column" n="L02"><hi rend="small">學医｜內科</hi>　橫田　鈴木玄德</ab>
+<ab xml:id="c023L03" type="column" n="L03">內科　久津間　高浦由哲</ab>
+<ab xml:id="c023L04" type="column" n="L04">仝　牛込　橘文秀</ab>
+<ab xml:id="c023L05" type="column" n="L05">本科　高柳　安藤玄道</ab>
+<ab xml:id="c023L06" type="column" n="L06">內科　奈良輪　佐野孝順</ab>
+<ab xml:id="c023L07" type="column" n="L07"><hi rend="small">學｜本科</hi>　矢那　松島道壽</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">內科　笹子　小島玄雄</ab>
+<ab xml:id="c024R02" type="column" n="R02">仝　中島　石渡玄桂</ab>
+<ab xml:id="c024R03" type="column" n="R03">本科　犬成　橫田養益</ab>
+<ab xml:id="c024R04" type="column" n="R04">仝　橫田　峰嶋玄壽</ab>
+<ab xml:id="c024R05" type="column" n="R05">外科　同所　石井道益</ab>
+<ab xml:id="c024R06" type="column" n="R06">內外科　同所　佐久間良齋</ab>
+<ab xml:id="c024L01" type="column" n="L01">周準縣</ab>
+<ab xml:id="c024L02" type="column" n="L02">啞科　飯野　今井祐伯</ab>
+<ab xml:id="c024L03" type="column" n="L03"><hi rend="small">學医｜內科</hi>　同所　稻村文英</ab>
+<ab xml:id="c024L04" type="column" n="L04">內科　同所　同　素庵</ab>
+<ab xml:id="c024L05" type="column" n="L05"><hi rend="small">歌人｜本科</hi>　富津　糟谷良輔</ab>
+<ab xml:id="c024L06" type="column" n="L06">外科　大堀　平野次郎右衛門</ab>
+<ab xml:id="c024L07" type="column" n="L07">本科　畑沢　田村玄仙</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01"><hi rend="small">學医｜本科</hi>　子安　鹿島康成</ab>
+<ab xml:id="c025R02" type="column" n="R02">內科　小山野　<unclear>劔</unclear>持良俊</ab>
+<ab xml:id="c025R03" type="column" n="R03">本科<hi rend="small">所著有周｜準医談</hi>　二間塚　山田<unclear>采</unclear>右衛門</ab>
+<ab xml:id="c025R04" type="column" n="R04">仝　大槻　鈴木玄節</ab>
+<ab xml:id="c025R05" type="column" n="R05">仝　同所　同　玄<unclear>篤</unclear></ab>
+<ab xml:id="c025R06" type="column" n="R06">仝　泉　岩沢東平</ab>
+<ab xml:id="c025R07" type="column" n="R07">仝　馬登　飯塚松菴</ab>
+<ab xml:id="c025L01" type="column" n="L01">天明縣</ab>
+<ab xml:id="c025L02" type="column" n="L02"><hi rend="small">痘瘡｜本科</hi>　吉野中村　糟谷修平</ab>
+<ab xml:id="c025L03" type="column" n="L03">學醫　同　駿次</ab>
+<ab xml:id="c025L04" type="column" n="L04">本科　佐貫　山田長順</ab>
+<ab xml:id="c025L05" type="column" n="L05">仝<hi rend="small">佐貫藩医</hi>　三枝俊德</ab>
+<ab xml:id="c025L06" type="column" n="L06">鍼治　同所　同　傳碩</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">房州</ab>
+<ab xml:id="c026R02" type="column" n="R02">長挾縣</ab>
+<ab xml:id="c026R03" type="column" n="R03">產科　湊湊　沼野玄昌</ab>
+<ab xml:id="c026R04" type="column" n="R04">眼家　同所　佐藤文敎</ab>
+<ab xml:id="c026R05" type="column" n="R05">外科　天津　岡本雄碩</ab>
+<ab xml:id="c026R06" type="column" n="R06">內科　同所　小倉恭庵</ab>
+<ab xml:id="c026R07" type="column" n="R07"><hi rend="small">外科｜產術</hi>　眞洲崎　戶川玄安</ab>
+<ab xml:id="c026L01" type="column" n="L01">本科　前原　牧野春貞</ab>
+<ab xml:id="c026L02" type="column" n="L02"><hi rend="small">學医｜內科</hi>　同所　井上隆司</ab>
+<ab xml:id="c026L03" type="column" n="L03"><hi rend="small">學医｜本科</hi>　磯村　尾崎太玄</ab>
+<ab xml:id="c026L04" type="column" n="L04">本科　波太　安部永益</ab>
+<ab xml:id="c026L05" type="column" n="L05">內科　江見　渡邊宗玄</ab>
+<ab xml:id="c026L06" type="column" n="L06">本科　根本　岩佐道敬</ab>
+<ab xml:id="c026L07" type="column" n="L07">仝　布良　川上高益</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">本科　太神宮　吉田文仲</ab>
+<ab xml:id="c027R02" type="column" n="R02">內科　成川　高津由章</ab>
+<ab xml:id="c027L01" type="label" n="L01">跋</ab>
+<ab xml:id="c027L02" type="column" n="L02">英齋水戶人也遊房總有年于茲一</ab>
+<ab xml:id="c027L03" type="column" n="L03">日飄然持一小冊子示余曰<unclear>列</unclear><unclear>云</unclear></ab>
+<ab xml:id="c027L04" type="column" n="L04"><unclear>種</unclear>錄房總醫家姓名里居爲內外</ab>
+<ab xml:id="c027L05" type="column" n="L05">殊科<unclear>分</unclear>古今派<unclear>欲</unclear><unclear>必</unclear>加一言庶有以</ab>
+<ab xml:id="c027L06" type="column" n="L06"><unclear>使</unclear><unclear>無</unclear><unclear>夭</unclear>疾矣予曰善哉先生之<unclear>言</unclear><unclear>莫</unclear></ab>
+<ab xml:id="c027L07" type="column" n="L07">大於孝仲尼之教莫先於孝者也夫</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">何也以子<unclear>親</unclear>事之親<unclear>莫</unclear><unclear>能</unclear><unclear>盡</unclear><unclear>之</unclear><unclear>以</unclear>父</ab>
+<ab xml:id="c028R02" type="column" n="R02">母之疾病爲先故程伊川曰子<unclear>親</unclear><unclear>莫</unclear>不</ab>
+<ab xml:id="c028R03" type="column" n="R03"><unclear>一</unclear>可<unclear>知</unclear>醫也醫固不可<unclear>不</unclear><unclear>知</unclear>而<unclear>知</unclear>之<unclear>易</unclear></ab>
+<ab xml:id="c028R04" type="column" n="R04"><unclear>耶</unclear><unclear>蓋</unclear>不可廢不可廢者一可<unclear>習</unclear>孝一<unclear>端</unclear></ab>
+<ab xml:id="c028R05" type="column" n="R05">矣文政乙酉仲冬</ab>
+<ab xml:id="c028R06" type="column" n="R06">上總晩生　江澤<unclear>惟</unclear>貞跋</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055641/canvas/28"/></div></body></text></TEI>

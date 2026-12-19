@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《房總醫家人名錄》（河崎英齋，千葉大學附屬圖書館亥鼻分館，國書 300055641） / Bōsō ika jinmeiroku — A Directory of Medical Practitioners in the Bōsō Region of Japan (1825)",
+  "doi": "10.5281/zenodo.25431144",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "醫師名錄",
+    "Medical directories",
+    "地方醫療",
+    "Regional medicine",
+    "醫學地理",
+    "Medical geography",
+    "醫療專業",
+    "Medical professions",
+    "醫學分科",
+    "Medical specialties",
+    "日本地方史",
+    "Japanese local history",
+    "千葉縣",
+    "Chiba Prefecture",
+    "江戶時代",
+    "Edo period",
+    "漢文",
+    "Literary Chinese",
+    "眼科史",
+    "History of ophthalmology",
+    "產科史",
+    "History of obstetrics",
+    "蘭學",
+    "Dutch studies",
+    "人名索引",
+    "Name indexes",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055641-boso-ika-jinmeiroku",
+  "license": "CC-BY-4.0"
+}
